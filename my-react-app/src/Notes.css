@@ -1,0 +1,49 @@
+ /* Notes Container */
+.notes {
+  margin-top: 20px;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+/* Title */
+.notes h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Textarea */
+.notes textarea {
+  width: 100%;
+  height: 130px;
+  border-radius: 12px;
+  border: none;
+  padding: 12px;
+  background: #f7f7f7;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.25s ease;
+  resize: none;
+}
+
+/* Focus Effect 🔥 */
+.notes textarea:focus {
+  background: #ffffff;
+  box-shadow: 0 0 0 2px #90caf9;
+}
+
+/* Placeholder Styling */
+.notes textarea::placeholder {
+  color: #888;
+  font-size: 13px;
+}
+
+/* Hover Effect */
+.notes textarea:hover {
+  background: #f0f0f0;
+}

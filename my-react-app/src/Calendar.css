@@ -1,0 +1,132 @@
+ /* Calendar Container */
+.calendar {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.header h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.header button {
+  border: none;
+  background: #f0f0f0;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.header button:hover {
+  background: #dcdcdc;
+  transform: scale(1.08);
+}
+
+/* Day Names */
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 10px;
+}
+
+.day-name {
+  text-align: center;
+  font-weight: 600;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+/* Day Box */
+.day {
+  padding: 14px;
+  text-align: center;
+  border-radius: 12px;
+  background: #f7f7f7;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+/* Hover Effect */
+.day:hover {
+  transform: translateY(-3px) scale(1.05);
+  background: #e8e8e8;
+}
+
+/* Click Animation */
+.clickable:active {
+  transform: scale(0.9);
+}
+
+/* Start Date */
+.start {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: white;
+  font-weight: bold;
+}
+
+/* End Date */
+.end {
+  background: linear-gradient(135deg, #f44336, #b71c1c);
+  color: white;
+  font-weight: bold;
+}
+
+/* Range Highlight (Improved 🔥) */
+.range {
+  background: linear-gradient(135deg, #f9f9f9, #95cfff);
+  color: white;
+}
+
+/* Today Highlight (Improved 🔥) */
+.today {
+  border: 2px solid #2196f3;
+  color: #add2ef;
+  font-weight: bold;
+}
+
+/* Weekend Highlight */
+.day:nth-child(7n),
+.day:nth-child(7n+1) {
+  color: #420202;
+}
+
+/* Reset Button */
+.reset {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.reset-btn {
+  padding: 10px 18px;
+  border: none;
+  background: linear-gradient(135deg, #000, #333);
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+  background: linear-gradient(135deg, #333, #000);
+  transform: scale(1.08);
+}
